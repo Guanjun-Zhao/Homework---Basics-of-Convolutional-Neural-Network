@@ -1,0 +1,5 @@
+# 助教判分环境（见课程说明）：CUDA 12.0；torch>=2.10,<3；torchvision>=0.25,<0.26
+# 本地可为 CPU 版 PyTorch；pip install -r 时请按机器选择 PyTorch 官方索引中的 cu121/cu124 或 cpu 包。
+torch>=2.10.0,<3
+torchvision>=0.25.0,<0.26
+matplotlib>=3.8.0

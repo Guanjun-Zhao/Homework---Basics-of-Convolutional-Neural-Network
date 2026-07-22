@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Dataset (too large for GitHub; download CIFAR-10 locally when training)
+data/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Model checkpoints / temp
+*.pth
+*.pt
+*.ckpt
+*.pkl
